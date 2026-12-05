@@ -94,6 +94,17 @@ equilibrium_propagation
 
 - [MNIST equilibrium propagation](equilibrium_propagation.md): Completed training, reproducible configuration and learning curves.
 
+### QQuant mixed-precision weight allocation
+
+```{toctree}
+:maxdepth: 1
+:hidden:
+
+qquant
+```
+
+- [QQuant mixed precision](qquant.md): Allocate weight bit widths under memory and BOPs budgets.
+
 ## Case Studies
 
 Case studies build directly on the hands-on tutorials and show how KPP is used on larger-scale public datasets. Each study packages a complete pipeline: data loading, model definition, training, and evaluation, and lives alongside a runnable example under `example/`.

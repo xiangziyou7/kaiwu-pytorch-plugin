@@ -7,6 +7,7 @@ from .full_boltzmann_machine import BoltzmannMachine
 from .maifs import FeatureSelectionWrapper, QuadraticLinearSolver
 from .qdeq import QDEQ, QDEQConfig
 from .qdiffusion import EnergyModel, QDiffusion, QDiffusionConfig
+from .qquant import QQuantAllocator, QQuantConfig, QQuantResult, apply_mixed_precision_quantization
 from .qvae import QVAE
 from .restricted_boltzmann_machine import RestrictedBoltzmannMachine
 
@@ -31,6 +32,10 @@ __all__ = [
     "EPConv2d",
     "QDiffusion",
     "QDiffusionConfig",
+    "QQuantConfig",
+    "QQuantResult",
+    "QQuantAllocator",
+    "apply_mixed_precision_quantization",
     "FeatureSelectionWrapper",
     "QuadraticLinearSolver",
     "enable_usage_stats",
